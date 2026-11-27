@@ -1,0 +1,10 @@
+{
+ "iters": 150,
+ "lr_step": 120,
+ "seed": 2015,
+ "n_train_images": 4,
+ "gpu_name": "NVIDIA GeForce RTX 3080 Laptop GPU",
+ "train_seconds_this_session": 42.258516788482666,
+ "start_iter": 0,
+ "tf32": true
+}

@@ -1,0 +1,22 @@
+aeroplane      0.00
+bicycle        0.00
+bird           0.00
+boat           0.00
+bottle         0.00
+bus            0.00
+car            0.00
+cat            0.00
+chair          0.00
+cow            0.00
+diningtable    0.00
+dog            0.00
+horse          0.00
+motorbike      0.00
+person         0.00
+pottedplant    0.00
+sheep          0.00
+sofa           0.00
+train          0.00
+tvmonitor      0.00
+mAP 0.00 on 5 images (2.440 s/img, device cpu)
+MATCH: final_metrics.json 0.00 vs now 0.00

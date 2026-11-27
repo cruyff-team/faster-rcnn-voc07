@@ -1,0 +1,10 @@
+{
+ "iters": 30,
+ "lr_step": 25,
+ "seed": 2015,
+ "n_train_images": 2,
+ "gpu_name": "cpu",
+ "train_seconds_this_session": 98.9949963092804,
+ "start_iter": 0,
+ "tf32": true
+}

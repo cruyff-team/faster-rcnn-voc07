@@ -1,0 +1,54 @@
+device cuda gpu_name NVIDIA A10 torch 2.9.1+cu126
+trainval images used: 5011
+trainable params 136,818,079
+it 20 lr 0.001 loss 2.6025 rpn_cls 0.6660 rpn_reg 0.0149 frcn_cls 1.5936 frcn_reg 0.3281 0.115s/it mem 2.2GB
+it 40 lr 0.001 loss 1.9215 rpn_cls 0.6084 rpn_reg 0.0186 frcn_cls 0.9558 frcn_reg 0.3387 0.059s/it mem 2.2GB
+it 60 lr 0.001 loss 1.7269 rpn_cls 0.5375 rpn_reg 0.0269 frcn_cls 0.8024 frcn_reg 0.3601 0.059s/it mem 2.2GB
+it 80 lr 0.001 loss 1.5394 rpn_cls 0.4545 rpn_reg 0.0225 frcn_cls 0.7367 frcn_reg 0.3257 0.059s/it mem 2.2GB
+it 100 lr 0.001 loss 1.6534 rpn_cls 0.3746 rpn_reg 0.0225 frcn_cls 0.8205 frcn_reg 0.4358 0.059s/it mem 2.2GB
+it 120 lr 0.001 loss 1.6411 rpn_cls 0.3398 rpn_reg 0.0282 frcn_cls 0.9280 frcn_reg 0.3452 0.057s/it mem 2.2GB
+it 140 lr 0.001 loss 1.2580 rpn_cls 0.3051 rpn_reg 0.0261 frcn_cls 0.6439 frcn_reg 0.2829 0.058s/it mem 2.2GB
+it 160 lr 0.001 loss 1.2234 rpn_cls 0.2678 rpn_reg 0.0306 frcn_cls 0.6248 frcn_reg 0.3001 0.058s/it mem 2.2GB
+it 180 lr 0.001 loss 1.3390 rpn_cls 0.2590 rpn_reg 0.0288 frcn_cls 0.7104 frcn_reg 0.3408 0.057s/it mem 2.2GB
+it 200 lr 0.001 loss 1.2911 rpn_cls 0.3009 rpn_reg 0.0448 frcn_cls 0.6521 frcn_reg 0.2933 0.058s/it mem 2.2GB
+it 220 lr 0.001 loss 1.6302 rpn_cls 0.3644 rpn_reg 0.0538 frcn_cls 0.8108 frcn_reg 0.4012 0.057s/it mem 2.2GB
+it 240 lr 0.001 loss 1.4586 rpn_cls 0.2291 rpn_reg 0.0193 frcn_cls 0.7905 frcn_reg 0.4197 0.058s/it mem 2.2GB
+it 260 lr 0.001 loss 1.6289 rpn_cls 0.2499 rpn_reg 0.0297 frcn_cls 0.8961 frcn_reg 0.4532 0.059s/it mem 2.2GB
+it 280 lr 0.001 loss 1.3425 rpn_cls 0.2466 rpn_reg 0.0305 frcn_cls 0.6558 frcn_reg 0.4095 0.058s/it mem 2.2GB
+it 300 lr 0.001 loss 1.2441 rpn_cls 0.2383 rpn_reg 0.0291 frcn_cls 0.6224 frcn_reg 0.3543 0.058s/it mem 2.2GB
+TEST mAP 7.52 on 200 images
+{
+ "iters": 300,
+ "lr_step": 60000,
+ "seed": 2015,
+ "n_train_images": 5011,
+ "gpu_name": "NVIDIA A10",
+ "train_seconds_this_session": 18.595040528,
+ "start_iter": 0,
+ "tf32": true,
+ "test_mAP": 0.07519002732573521,
+ "test_aps": {
+  "aeroplane": 0.18181818181818182,
+  "bicycle": 0.20454545454545456,
+  "bird": 0.07398570563501607,
+  "boat": 0.0,
+  "bottle": 0.0,
+  "bus": 0.0,
+  "car": 0.19922972136712597,
+  "cat": 0.29743083003952564,
+  "chair": 0.09090909090909091,
+  "cow": 0.0,
+  "diningtable": 0.0,
+  "dog": 0.15980073847720908,
+  "horse": 0.0,
+  "motorbike": 0.1181818181818182,
+  "person": 0.17789900554128196,
+  "pottedplant": 0.0,
+  "sheep": 0.0,
+  "sofa": 0.0,
+  "train": 0.0,
+  "tvmonitor": 0.0
+ },
+ "n_test_images": 200,
+ "eval_s_per_img": 0.03376748657500002
+}

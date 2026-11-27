@@ -1,0 +1,21 @@
+aeroplane     70.27  npos 285 ndet 553
+bicycle       76.76  npos 337 ndet 897
+bird          67.74  npos 459 ndet 998
+boat          53.71  npos 263 ndet 1110
+bottle        47.15  npos 469 ndet 1987
+bus           75.44  npos 213 ndet 723
+car           79.10  npos 1201 ndet 2692
+cat           79.77  npos 358 ndet 758
+chair         45.98  npos 756 ndet 3661
+cow           74.55  npos 244 ndet 801
+diningtable   64.37  npos 206 ndet 1258
+dog           74.75  npos 489 ndet 1148
+horse         82.67  npos 348 ndet 804
+motorbike     75.46  npos 325 ndet 890
+person        75.52  npos 4528 ndet 8422
+pottedplant   36.16  npos 480 ndet 2844
+sheep         71.61  npos 242 ndet 653
+sofa          65.50  npos 239 ndet 1279
+train         75.65  npos 282 ndet 766
+tvmonitor     65.97  npos 308 ndet 1848
+mAP 67.9068 over 4952 images

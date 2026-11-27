@@ -1,0 +1,9 @@
+NVIDIA GeForce RTX 3080 Laptop GPU
+eval 500/4952  0.149 s/img
+eval 1000/4952  0.199 s/img
+eval 1500/4952  0.205 s/img
+eval 2000/4952  0.210 s/img
+eval 2500/4952  0.204 s/img
+eval 3000/4952  0.202 s/img
+eval 3500/4952  0.203 s/img
+eval 4000/4952  0.201 s/img

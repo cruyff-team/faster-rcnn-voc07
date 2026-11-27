@@ -1,0 +1,33 @@
+gpu NVIDIA A10
+checkpoint sha256 61629fc4e0a841ff6fce2cfebadde9153233d12bb963198c1071461849dbb5b8
+eval 500/4952  0.038 s/img
+eval 1000/4952  0.038 s/img
+eval 1500/4952  0.037 s/img
+eval 2000/4952  0.037 s/img
+eval 2500/4952  0.037 s/img
+eval 3000/4952  0.037 s/img
+eval 3500/4952  0.037 s/img
+eval 4000/4952  0.037 s/img
+eval 4500/4952  0.037 s/img
+aeroplane     70.27
+bicycle       76.76
+bird          67.74
+boat          53.71
+bottle        47.15
+bus           75.44
+car           79.11
+cat           79.77
+chair         45.98
+cow           74.55
+diningtable   64.37
+dog           74.77
+horse         82.67
+motorbike     75.46
+person        75.52
+pottedplant   36.16
+sheep         71.61
+sofa          65.47
+train         75.65
+tvmonitor     65.97
+mAP 67.91 on 4952 images (0.037 s/img, device cuda)
+MATCH: final_metrics.json 67.91 vs now 67.91

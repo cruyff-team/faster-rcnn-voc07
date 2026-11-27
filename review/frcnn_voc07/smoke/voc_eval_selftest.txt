@@ -1,0 +1,1 @@
+voc_eval self-test OK

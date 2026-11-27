@@ -1,0 +1,82 @@
+[
+  {
+    "object_id": "ap-CUyJROAhHHMZQf1Ull7QlE",
+    "description": "frcnn-voc07",
+    "environment": "main",
+    "interval_start": "2026-11-27T04:00:00",
+    "resource": "A10G",
+    "cost": "0.24750152"
+  },
+  {
+    "object_id": "ap-CUyJROAhHHMZQf1Ull7QlE",
+    "description": "frcnn-voc07",
+    "environment": "main",
+    "interval_start": "2026-11-27T04:00:00",
+    "resource": "Memory",
+    "cost": "0.01440009"
+  },
+  {
+    "object_id": "ap-CUyJROAhHHMZQf1Ull7QlE",
+    "description": "frcnn-voc07",
+    "environment": "main",
+    "interval_start": "2026-11-27T04:00:00",
+    "resource": "CPU",
+    "cost": "0.04257026"
+  },
+  {
+    "object_id": "ap-XwflMOOOQuQ4gzeVpFgKbf",
+    "description": "frcnn-voc07",
+    "environment": "main",
+    "interval_start": "2026-11-27T04:00:00",
+    "resource": "A10G",
+    "cost": "0.02077807"
+  },
+  {
+    "object_id": "ap-XwflMOOOQuQ4gzeVpFgKbf",
+    "description": "frcnn-voc07",
+    "environment": "main",
+    "interval_start": "2026-11-27T04:00:00",
+    "resource": "Memory",
+    "cost": "0.00121557"
+  },
+  {
+    "object_id": "ap-XwflMOOOQuQ4gzeVpFgKbf",
+    "description": "frcnn-voc07",
+    "environment": "main",
+    "interval_start": "2026-11-27T04:00:00",
+    "resource": "CPU",
+    "cost": "0.00388814"
+  },
+  {
+    "object_id": "ap-XwflMOOOQuQ4gzeVpFgKbf",
+    "description": "frcnn-voc07",
+    "environment": "main",
+    "interval_start": "2026-11-27T04:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00008509"
+  },
+  {
+    "object_id": "ap-CUyJROAhHHMZQf1Ull7QlE",
+    "description": "frcnn-voc07",
+    "environment": "main",
+    "interval_start": "2026-11-27T05:00:00",
+    "resource": "A10G",
+    "cost": "1.10000382"
+  },
+  {
+    "object_id": "ap-CUyJROAhHHMZQf1Ull7QlE",
+    "description": "frcnn-voc07",
+    "environment": "main",
+    "interval_start": "2026-11-27T05:00:00",
+    "resource": "Memory",
+    "cost": "0.06400022"
+  },
+  {
+    "object_id": "ap-CUyJROAhHHMZQf1Ull7QlE",
+    "description": "frcnn-voc07",
+    "environment": "main",
+    "interval_start": "2026-11-27T05:00:00",
+    "resource": "CPU",
+    "cost": "0.18920066"
+  }
+]

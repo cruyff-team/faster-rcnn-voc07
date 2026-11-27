@@ -1,0 +1,15 @@
+NVIDIA GeForce RTX 3080 Laptop GPU, 66
+ckpt sha256 61629fc4e0a841ff6fce2cfebadde9153233d12bb963198c1071461849dbb5b8
+gpu NVIDIA GeForce RTX 3080 Laptop GPU
+ckpt keys ['iter', 'cfg'] iter 80000
+250/2476 0.091 s/img
+500/2476 0.114 s/img
+750/2476 0.131 s/img
+1000/2476 0.143 s/img
+1250/2476 0.166 s/img
+1500/2476 0.168 s/img
+1750/2476 0.176 s/img
+2000/2476 0.186 s/img
+2250/2476 0.197 s/img
+done 2476 images
+81
