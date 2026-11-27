@@ -11,4 +11,4 @@ What is not in this repository:
 
 Local folder paths and account names in logs were replaced with placeholders such as `<repo>` and `<home>`. Nothing else in the logs was edited.
 
-No license has been chosen yet, so all rights are reserved for now.
+The code is released under the MIT license. See `LICENSE`.
